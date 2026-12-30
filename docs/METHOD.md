@@ -100,7 +100,12 @@ rate can still exceed the nominal one, and the report warns when a few runs carr
 
 Hindsight picks the luckiest schedule of each seed. If the runs of one seed differ only through the choices, for example because
 all experts face the same arrivals and service times, luck differs less and the hindsight bound is tighter. In a queueing
-network this alone turned "unresolved" into "no". It is valid as long as no manager can see the random numbers still to come.
+network this alone turned "unresolved" into "no".
+
+One condition is required, not optional: on each seed, two schedules that agree up to a decision must produce the same states and
+observations up to that decision. Restarting every run from the same seed is enough. If each schedule has a random stream of its
+own, the hindsight value can fall below what a manager earns, and a "no" would be wrong. Managers must not see random numbers still
+to come.
 
 ## The paired bound
 

@@ -60,13 +60,28 @@ some of them inconsistent), 1 for the first and 1 for the third. With `deploy_ru
   the tasks and loses 0.1 on the rest, that limit was too low in 21% of 500 audits with 30 tasks, 7% with 50 and at most 1.2%
   from 100: a small table can miss every such task. With `max_gain` it was too low in at most 1.2% for every size.
 
+## How much data a decision needs
+
+"Unresolved" is a common answer in small tables. These rates are for two experts, right-or-wrong outcomes and a margin of 0.05.
+The best possible router is among the tested ones, so real routers will need more data for `pursue`.
+
+| True gain of the best router | Correct answer | 100 tasks | 300 tasks | 1,000 tasks |
+|---|---|---|---|---|
+| a tenth of the margin | `skip` | 58 to 61% | 100% | 100% |
+| half the margin | `skip` | 9 to 10% | 38% | 96 to 97% |
+| 1.5 margins | `pursue` | 7 to 12% | 39 to 41% | 89% |
+| 2 margins | `pursue` | 37 to 43% | 90 to 91% | 100% |
+
+With five experts, 100 tasks never gave `skip`. In `audit_additive` with three decisions per run, "feedback: yes" at 1.5 margins
+came in 45% of audits with 100 seeds and in 90% with 300.
+
 ## Rare cases and heavy tails
 
 - **Pass `max_gain` if rare tasks or runs could bring much of the gain.** The audits allow for a kind of task that your
   data miss, but only of a size that your data show. If 1% of the tasks bring the whole gain and are unlike the rest,
   `skip` was wrong in 62% of audits with 50 tasks, 15% with 200 and none with 1,000. For repeated decisions, "no" was
   wrong in 56% with 30 seeds, 27% with 100 and 3% from 300. With `max_gain` (the most one task or run can bring; 1 when
-  the reward is 0 or 1 without costs) every such rate was at most 2.2%, but larger margins or more data are then
+  the reward is 0 or 1 without costs) every such rate was at most 2.3%, but larger margins or more data are then
   needed for a "no".
 - **Pass `max_loss` if a manager could fail badly now and then.** With a manager that picks well but loses 1 to 1.5 on 1%
   of the cases, `pursue` and "deploy: yes" were wrong in at most 6% of audits. A router that always picks the cheapest
