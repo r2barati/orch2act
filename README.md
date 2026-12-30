@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/r2barati/orch2act/main/docs/images/logo.png" width="130" alt="Orch2Act">
+<img src="docs/images/logo.png" width="130" alt="Orch2Act">
 
 # Orch2Act
 
@@ -48,7 +48,7 @@ building it: an upper bound on what any orchestrator could gain, the gain of the
 a margin you declare.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/r2barati/orch2act/main/docs/images/overview.png" width="95%" alt="From a table of outcomes, over what could be gained, to the answers skip, pursue or unresolved">
+<img src="docs/images/overview.png" width="95%" alt="From a table of outcomes, over what could be gained, to the answers skip, pursue or unresolved">
 </div>
 
 ### What's included
@@ -72,7 +72,7 @@ a margin you declare.
 ### The same gap can mean opposite things
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/r2barati/orch2act/main/docs/images/routing_gap.png" width="80%" alt="Share of the hindsight gap that a simple router gained">
+<img src="docs/images/routing_gap.png" width="80%" alt="Share of the hindsight gap that a simple router gained">
 </div>
 
 We audited two public benchmarks. Hindsight leaves room almost everywhere in both. A simple router is shown to gain a 5%

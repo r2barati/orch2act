@@ -1,12 +1,12 @@
 [build-system]
-requires = ["hatchling>=1.24"]
+requires = ["hatchling>=1.24", "hatch-fancy-pypi-readme>=24.1"]
 build-backend = "hatchling.build"
 
 [project]
 name = "orch2act"
 version = "0.1.0"
 description = "Before you build an orchestrator: measure whether choosing among experts, models, tools or agents can pay off."
-readme = "README.md"
+dynamic = ["readme"]
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -28,6 +28,17 @@ dependencies = ["numpy>=1.24", "scipy>=1.10"]
 [project.optional-dependencies]
 plot = ["matplotlib>=3.7"]
 dev = ["matplotlib>=3.7", "pandas", "pytest>=7", "pytest-cov>=4", "ruff==0.17.8"]
+
+# GitHub shows the images of README.md by relative path; PyPI needs the full address
+[tool.hatch.metadata.hooks.fancy-pypi-readme]
+content-type = "text/markdown"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.fragments]]
+path = "README.md"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = 'src="(docs)/'
+replacement = 'src="https://raw.githubusercontent.com/r2barati/orch2act/main/\1/'
 
 [project.urls]
 Homepage = "https://github.com/r2barati/orch2act"
