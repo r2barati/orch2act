@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "orch2act"
+version = "0.1.0"
+description = "Before you build an orchestrator: measure whether choosing among experts, models, tools or agents can pay off."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Reza Barati" }, { name = "Qinmin Vivian Hu" }]
+keywords = ["LLM routing", "algorithm selection", "multi-agent systems", "mixture of experts", "tool selection", "orchestration", "evaluation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+dev = ["matplotlib>=3.7", "pandas", "pytest>=7", "pytest-cov>=4", "ruff==0.17.8"]
+
+[project.urls]
+Homepage = "https://github.com/r2barati/orch2act"
+Documentation = "https://github.com/r2barati/orch2act/blob/main/docs/METHOD.md"
+Issues = "https://github.com/r2barati/orch2act/issues"
+Changelog = "https://github.com/r2barati/orch2act/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/orch2act"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/examples", "/docs", "/README.md", "/LICENSE", "/CITATION.cff", "/CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src"]
+pythonpath = ["src"]     # always test this source, not an installed copy
+addopts = "--doctest-modules --strict-markers"
+markers = ["slow: repeats audits to measure error rates"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+ignore = ["E731", "E741", "B905", "B023"]     # short lambdas, one-letter names, zip without strict
+
+[tool.coverage.run]
+source = ["orch2act"]
+branch = true
