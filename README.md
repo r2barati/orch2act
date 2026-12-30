@@ -31,6 +31,8 @@
 
 - **Paper:** *Orch2Act: Is There Anything to Orchestrate?* is accepted to the **Findings of AAMAS 2027**.
 - **Software:** version 0.1.0 is the first release.
+- **Coming in January 2027:** the archive with data, protocols and studies on Zenodo, and the package on PyPI. Until then
+  the links to the archive do not open.
 
 ---
 
@@ -100,14 +102,16 @@ questions about feedback stayed open.
 
 ## Installation
 
-```bash
-pip install "orch2act[plot]"
-```
-
-The latest version from GitHub:
+Install from GitHub:
 
 ```bash
 pip install "orch2act[plot] @ git+https://github.com/r2barati/orch2act"
+```
+
+Once version 0.1.0 is on PyPI:
+
+```bash
+pip install "orch2act[plot]"
 ```
 
 ---
