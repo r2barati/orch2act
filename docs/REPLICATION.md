@@ -14,10 +14,7 @@ It cannot recreate outcomes, repair a biased benchmark, or show that a new route
 
 ## Fix the environment
 
-Pin the version, so that others get your numbers. The commands below work once version 0.1.0 is on PyPI. Until then,
-replace `"orch2act==0.1.0"` with `"orch2act @ git+https://github.com/r2barati/orch2act"`.
-
-With [uv](https://docs.astral.sh/uv/) nothing needs to be installed first:
+Pin the version, so that others get your numbers. With [uv](https://docs.astral.sh/uv/) nothing needs to be installed first:
 
 ```bash
 uv run --with "orch2act==0.1.0" --with pandas python audit.py
