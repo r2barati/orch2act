@@ -31,7 +31,7 @@
 
 - **Paper:** *Orch2Act: Is There Anything to Orchestrate?* is accepted to the **Findings of AAMAS 2027**.
 - **Software:** version 0.1.0 is the first release.
-- **Archive:** the data, protocols and studies open on Zenodo in January 2027. The links to the archive work from then on.
+- **Archive:** the data, protocols and studies are on Zenodo: [doi:10.5281/zenodo.25742459](https://doi.org/10.5281/zenodo.25742459).
 
 ---
 
