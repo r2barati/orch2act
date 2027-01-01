@@ -6,7 +6,7 @@
 
 ### Before you build an orchestrator, find out whether there is anything to orchestrate
 
-[![Paper](https://img.shields.io/badge/Paper-Findings%20of%20AAMAS%202027-2a5fc4.svg)](#citation)
+[![Paper](https://img.shields.io/badge/Paper-Findings%20of%20AAMAS%202027-2a5fc4.svg)](https://arxiv.org/abs/2612.49512) [![arXiv](https://img.shields.io/badge/arXiv-2612.49512-b31b1b.svg)](https://arxiv.org/abs/2612.49512)
 [![Data and studies](https://img.shields.io/badge/Zenodo-data%20and%20studies-1a8f7a.svg)](https://doi.org/10.5281/zenodo.25742459)
 [![Tests](https://github.com/r2barati/orch2act/actions/workflows/test.yml/badge.svg)](https://github.com/r2barati/orch2act/actions/workflows/test.yml)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/r2barati/orch2act/blob/main/LICENSE)
@@ -29,7 +29,7 @@
 
 ## News
 
-- **Paper:** *Orch2Act: Is There Anything to Orchestrate?* is accepted to the **Findings of AAMAS 2027**.
+- **Paper:** *Orch2Act: Is There Anything to Orchestrate?* is accepted to the **Findings of AAMAS 2027**; preprint on arXiv: [arXiv:2612.49512](https://arxiv.org/abs/2612.49512).
 - **Software:** version 0.1.0 is the first release.
 - **Archive:** the data, protocols and studies are on Zenodo: [doi:10.5281/zenodo.25742459](https://doi.org/10.5281/zenodo.25742459).
 
@@ -314,7 +314,9 @@ If you use Orch2Act, please cite the paper:
   title     = {Orch2Act: Is There Anything to Orchestrate? Bounding the Value of Expert Orchestration},
   author    = {Barati, Reza and Hu, Qinmin Vivian},
   booktitle = {Findings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)},
-  year      = {2027}
+  year      = {2027},
+  eprint    = {2612.49512},
+  archivePrefix = {arXiv},
 }
 ```
 
